@@ -24,7 +24,7 @@ Fonts: Formula1 Display (headings) and Titillium Web (body).
 
 - **Hero**: role, short bio, quick stats
 - **Skills**: frontend, backend, databases, AI/ML, languages, tooling
-- **Projects**: eight builds, each linked to its source code and, where deployed, the live app
+- **Projects**: nine builds, each linked to its source code and, where deployed, the live app
 - **Education**: NIE Mysuru and Creative PU College
 - **Contact**: email, GitHub, LinkedIn, WhatsApp, résumé download
 
@@ -32,6 +32,7 @@ Fonts: Formula1 Display (headings) and Titillium Web (body).
 
 | Project | Stack | Links |
 |---|---|---|
+| lsproj | Next.js, React, TypeScript, Supabase, PostgreSQL, Three.js | [Live](https://lsproj.vercel.app) |
 | AI Semester Companion | React, Express, MongoDB, OpenAI, RAG, Redis, Docker | [Code](https://github.com/akshobyaas/ai-semester-companion) |
 | Smart Farming System (B.E. major project) | Django, React, TensorFlow/MobileNetV2, Gemini | [Code](https://github.com/akshobyaas/farmmjr) |
 | Haajari | MERN, PWA, offline sync | [Code](https://github.com/akshobyaas/haajari) · [Live](https://haajari.onrender.com/login) |
